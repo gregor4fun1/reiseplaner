@@ -217,3 +217,8 @@ dialog::backdrop { background: rgb(0 0 0 / .45); }
   #add::before { content: "+"; font-size: 26px; font-weight: 400; }
   .leaflet-popup-content-wrapper { max-width: calc(100vw - 32px); }
 }
+/* Handy: auf der Karte keine Kopfzeile, sie gehört zum Plan */
+@media (max-width: 899px) {
+  body[data-view="map"] #trip > header { display: none; }
+  body[data-view="map"] .banner { top: var(--top); }
+}
