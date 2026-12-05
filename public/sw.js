@@ -1,5 +1,5 @@
 // Netz zuerst, bei fehlender Verbindung der zuletzt geladene Stand.
-const CACHE = 'reiseplaner-v8';
+const CACHE = 'reiseplaner-v9';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {

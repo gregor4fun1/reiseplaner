@@ -94,10 +94,13 @@
   "author": "Claude",
   "parent": "Hütte Schweden",
   "features": [
-   "Hecht, Barsch und Zander zwischen den Inseln",
-   "An der Küste ohne Angelkarte erlaubt",
-   "Aluboot der Hütte nutzen",
-   "Schonzeiten und Mindestmaße prüfen"
+   "Angelplatz: flache, bewachsene Buchten im inneren Schärengarten",
+   "Viele Hechte, eher kleinere Fische",
+   "Starker Barschbestand, im Sommer an Kanten und Steinhaufen",
+   "Zander im Juli und August mit Gummifisch",
+   "Hecht: nur 40–75 cm entnehmen, Zander ab 45 cm",
+   "Stahlvorfach verwenden",
+   "Achtung: fast alles Privatwasser, Regeln bei Länsstyrelsen prüfen"
   ],
   "images": [
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Stanna.jpg/1280px-Stanna.jpg"
@@ -325,11 +328,13 @@
   "author": "Claude",
   "parent": "Hütte Norwegen",
   "features": [
-   "Seelachs, Dorsch, Makrele, Leng",
-   "Im Meer ohne Angelkarte, nur Handangel",
-   "Echolot und Plotter am Boot nutzen",
-   "Achtung: Wetter und Seegang vorher prüfen",
-   "Mindestmaße beachten"
+   "Zielfische: Seelachs, Pollack, Dorsch, Leng, Lumb, Makrele",
+   "Leng und Seehecht auf 90–150 m mit Makrelenfetzen",
+   "Lumb schon ab ca. 40 m",
+   "Pollack und Seelachs an Kanten mit Pilker oder Gummifisch",
+   "Echolot nutzen, Drift beachten",
+   "Achtung: mit kleinem Boot nur bei wenig Wind hinaus",
+   "Im Meer ohne Angelkarte, Mindestmaße beachten"
   ],
   "images": [
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sotra-Bergen-Norwegia.JPG/1280px-Sotra-Bergen-Norwegia.JPG"
@@ -650,5 +655,101 @@
   "lat": 60.6837067,
   "lon": 6.4079051,
   "place": "Voss, Norwegen"
+ },
+ {
+  "title": "Angelplatz Slätbaken – große Hechte und Zander",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Schweden",
+  "features": [
+   "Bucht direkt vor der Hütte, vom Göta-Kanal bis Stegeborg",
+   "Weniger Fische als in den Schären, dafür größere Hechte",
+   "Hecht, Barsch und Zander",
+   "Flaches Wasser mit Schilf, 1–4 m Tiefe absuchen",
+   "Hecht: nur 40–75 cm entnehmen, Zander ab 45 cm"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sl%C3%A4tbaken_-_Jusk%C3%B6n_2.jpg/1280px-Sl%C3%A4tbaken_-_Jusk%C3%B6n_2.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Sl%C3%A4tbaken%2C_Jusk%C3%B6n_1.jpg/1280px-Sl%C3%A4tbaken%2C_Jusk%C3%B6n_1.jpg"
+  ],
+  "lat": 58.4565021,
+  "lon": 16.5325513,
+  "place": "Slätbaken, Mogata, Schweden"
+ },
+ {
+  "title": "Angelplatz Korsfjord",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Fjord zwischen Sotra und Austevoll",
+   "Viele gute Strecken zum Bootsangeln",
+   "Seelachs und Pollack an den Kanten",
+   "Leng und Lumb in der Tiefe",
+   "Entfernung per Boot ab der Hütte vorher prüfen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/9773600_Seihav_2016_3.jpg/1280px-9773600_Seihav_2016_3.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Austevollsferga.jpg/1280px-Austevollsferga.jpg"
+  ],
+  "lat": 60.17,
+  "lon": 5.17,
+  "place": "Korsfjorden, zwischen Sotra und Austevoll"
+ },
+ {
+  "title": "Angelplatz Marsteinen – Leuchtturm am offenen Meer",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Von Anglern oft empfohlen: Marstein, Tekslo und Golta",
+   "Große Pollack, Leng und Lumb",
+   "Liegt am Ausgang des Korsfjords zum offenen Meer",
+   "Achtung: nur bei ruhigem Wetter, lange Anfahrt per Boot",
+   "Entfernung ab der Hütte vorher prüfen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Marstein_Fyr.jpg/1280px-Marstein_Fyr.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Marstein_fyr_b%C3%B8lgebryter.jpg/1280px-Marstein_fyr_b%C3%B8lgebryter.jpg"
+  ],
+  "lat": 60.1306611,
+  "lon": 5.0091669,
+  "place": "Marstein fyr, Austevoll, Norwegen"
+ },
+ {
+  "title": "Angelplatz Golta und Tekslo",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Inseln vor der Südwestküste von Sotra",
+   "Pollack und Seelachs an den Schären",
+   "Makrele im Sommer in der Strömung",
+   "Achtung: offene Lage, Wind und Seegang prüfen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/BildoeySotra.jpg/1280px-BildoeySotra.jpg"
+  ],
+  "lat": 60.22,
+  "lon": 5,
+  "place": "Golta, Sotra, Norwegen"
+ },
+ {
+  "title": "Angelplatz Austefjord – Seelachs mit kleinen Pilkern",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Geschützter Fjord im Süden von Sotra",
+   "Seelachs am Fjordende mit kleinen Pilkern",
+   "Gute Wahl bei Wind, wenn es draußen zu rau ist"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Austefjorden_ferjekai.JPG/1280px-Austefjorden_ferjekai.JPG",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Porsvika%2C_Sund%2C_Sotra%2C_Hordaland%2C_Norway_-_panoramio.jpg/1280px-Porsvika%2C_Sund%2C_Sotra%2C_Hordaland%2C_Norway_-_panoramio.jpg"
+  ],
+  "lat": 60.1782214,
+  "lon": 5.0940237,
+  "place": "Austefjorden, Øygarden, Norwegen"
  }
 ]

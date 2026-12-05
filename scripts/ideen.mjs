@@ -11,7 +11,7 @@ const IDEAS = [
   { t: 'Ales Stenar – Steinschiff über der Ostsee', q: 'Ales stenar Kåseberga', ll: [55.383, 14.054], w: 'de:Ales stenar', f: ['59 Steine in Schiffsform auf der Steilküste', 'Ca. 20 Min. östlich von Ystad', 'Kurzer Fußweg ab Hafen Kåseberga', 'Räucherfisch im Hafen'] },
   { t: 'Nationalpark Stenshuvud', q: 'Stenshuvud nationalpark', ll: [55.66, 14.27], w: 'de:Nationalpark Stenshuvud', f: ['Aussichtshügel direkt an der Küste', 'Kurze Wanderung, ca. 1,5 h', 'Weißer Sandstrand zum Baden', 'Liegt an der Küstenstraße Richtung Norden'] },
   { t: 'Burgruine Stegeborg', p: 'Hütte Schweden', q: 'Stegeborgs slottsruin', ll: [58.441, 16.6], w: 'en:Stegeborg Castle', f: ['Ruine mit Turm direkt gegenüber der Hütte', 'Blick über die Schären', 'Zu Fuß oder mit dem Boot'] },
-  { t: 'Schärenangeln mit dem Boot', p: 'Hütte Schweden', q: 'Sankt Anna Söderköping', ll: [58.36, 16.82], img: [W('4/45/Stanna.jpg/1280px-Stanna.jpg')], f: ['Hecht, Barsch und Zander zwischen den Inseln', 'An der Küste ohne Angelkarte erlaubt', 'Aluboot der Hütte nutzen', 'Schonzeiten und Mindestmaße prüfen'] },
+  { t: 'Schärenangeln mit dem Boot', p: 'Hütte Schweden', q: 'Sankt Anna Söderköping', ll: [58.36, 16.82], img: [W('4/45/Stanna.jpg/1280px-Stanna.jpg')], f: ['Angelplatz: flache, bewachsene Buchten im inneren Schärengarten', 'Viele Hechte, eher kleinere Fische', 'Starker Barschbestand, im Sommer an Kanten und Steinhaufen', 'Zander im Juli und August mit Gummifisch', 'Hecht: nur 40–75 cm entnehmen, Zander ab 45 cm', 'Stahlvorfach verwenden', 'Achtung: fast alles Privatwasser, Regeln bei Länsstyrelsen prüfen'] },
   { t: 'Kajaktour im Sankt-Anna-Schärengarten', p: 'Hütte Schweden', q: 'Tyrislöt', ll: [58.335, 16.905], img: [W('8/8e/Asp%C3%B6ja_-_KMB_-_16001000092424.jpg/1280px-Asp%C3%B6ja_-_KMB_-_16001000092424.jpg')], f: ['Tausende kleine Inseln, ruhiges Wasser', 'Kajakverleih in Tyrislöt, vorab buchen', 'Halber oder ganzer Tag', 'Badepause auf einer Insel'] },
   { t: 'Badepause am Vänern bei Karlstad', q: 'Karlstad', ll: [59.38, 13.504], w: 'de:Vänern', f: ['Größter See Schwedens', 'Badestellen nahe der Stadt', 'Letzte Pause vor der norwegischen Grenze'] },
   { t: 'Holmenkollen-Schanze', q: 'Holmenkollbakken Oslo', ll: [59.964, 10.668], w: 'de:Holmenkollbakken', f: ['Blick vom Schanzenturm über Oslo und den Fjord', 'Skimuseum im Turm', 'Zipline von der Schanze, Öffnungszeiten prüfen'] },
@@ -24,7 +24,7 @@ const IDEAS = [
   { t: 'Stoltzekleiven – Treppe über Bergen', p: 'Hütte Norwegen', q: 'Stoltzekleiven Bergen', ll: [60.409, 5.335], w: 'en:Stoltzekleiven', f: ['Rund 900 Steinstufen steil nach oben', 'Ca. 30–45 Min. Aufstieg', 'Blick über Stadt und Fjord', 'Oben weiter Richtung Fløyen möglich'] },
   { t: 'Nordnes Sjøbad: Meerwasserbad mit Sauna', p: 'Hütte Norwegen', q: 'Nordnes sjøbad Bergen', ll: [60.3995, 5.3025], w: 'en:Nordnes', f: ['Beheiztes Meerwasserbecken direkt am Fjord', 'Sauna und Sprung ins Meer', 'Öffnungszeiten prüfen'] },
   { t: 'Fjell Festning – Bunkeranlage auf Sotra', p: 'Hütte Norwegen', q: 'Fjell festning', ll: [60.33, 5.08], w: 'no:Fjell festning', f: ['Deutsche Küstenfestung aus dem Zweiten Weltkrieg', 'Tunnel und Geschützstellung auf dem Berg', 'Weiter Blick über Sotra', 'Öffnungszeiten prüfen'] },
-  { t: 'Meeresangeln vor Sotra', p: 'Hütte Norwegen', q: 'Sotra', ll: [60.3, 5.0], img: [W('e/e5/Sotra-Bergen-Norwegia.JPG/1280px-Sotra-Bergen-Norwegia.JPG')], f: ['Seelachs, Dorsch, Makrele, Leng', 'Im Meer ohne Angelkarte, nur Handangel', 'Echolot und Plotter am Boot nutzen', 'Achtung: Wetter und Seegang vorher prüfen', 'Mindestmaße beachten'] },
+  { t: 'Meeresangeln vor Sotra', p: 'Hütte Norwegen', q: 'Sotra', ll: [60.3, 5.0], img: [W('e/e5/Sotra-Bergen-Norwegia.JPG/1280px-Sotra-Bergen-Norwegia.JPG')], f: ['Zielfische: Seelachs, Pollack, Dorsch, Leng, Lumb, Makrele', 'Leng und Seehecht auf 90–150 m mit Makrelenfetzen', 'Lumb schon ab ca. 40 m', 'Pollack und Seelachs an Kanten mit Pilker oder Gummifisch', 'Echolot nutzen, Drift beachten', 'Achtung: mit kleinem Boot nur bei wenig Wind hinaus', 'Im Meer ohne Angelkarte, Mindestmaße beachten'] },
   { t: 'Rubjerg Knude Fyr – Leuchtturm in der Düne', q: 'Rubjerg Knude Fyr', ll: [57.449, 9.774], w: 'de:Rubjerg Knude Fyr', f: ['Leuchtturm mitten in einer Wanderdüne', 'Ca. 30 Min. südlich von Hirtshals', 'Fußweg durch den Sand, ca. 20 Min.', 'Stark für Aufnahmen'] },
   { t: 'Grenen bei Skagen – wo zwei Meere sich treffen', q: 'Grenen Skagen', ll: [57.744, 10.65], w: 'de:Grenen', f: ['Nordspitze Dänemarks, Nordsee trifft Ostsee', 'Ca. 45 Min. Abstecher ab Hirtshals', 'Spaziergang über den Strand zur Spitze'] },
   { t: 'Råbjerg Mile – Wanderdüne', q: 'Råbjerg Mile', ll: [57.65, 10.406], w: 'de:Råbjerg Mile', f: ['Größte Wanderdüne Nordeuropas', 'Frei begehbar, wirkt wie Wüste', 'Liegt auf dem Weg nach Skagen'] },
@@ -42,6 +42,11 @@ const IDEAS = [
   { t: 'Abseilen an den Küstenklippen in Øygarden', p: 'Hütte Norwegen', q: 'Øygarden', ll: [60.52, 4.93], c: 'Øygarden coast cliffs', f: ['Geführte Tour mit Abseilen in eine Schlucht am Hjeltefjord', 'Auch Coasteering wird in der Region angeboten', 'Anbieter und Termine prüfen, vorab buchen'] },
   { t: 'Lyderhorn – Hausberg Richtung Sotra', p: 'Hütte Norwegen', q: 'Lyderhorn', ll: [60.375, 5.24], w: 'en:Lyderhorn', f: ['Einer der sieben Berge Bergens, 396 m', 'Aufstieg ca. 1 h', 'Blick über Schären, Sotra und Stadt', 'Gut für Aufnahmen bei Sonnenuntergang'] },
   { t: 'Rafting in Voss', q: 'Voss', ll: [60.628, 6.42], c: 'Voss rafting', f: ['Wildwasser-Rafting auf der Raundalselva', 'Ca. 3 h, ab ca. 150 € pro Person', 'Voss ist das Zentrum für Extremsport in Norwegen', 'Vorab buchen'] },
+  { t: 'Angelplatz Slätbaken – große Hechte und Zander', p: 'Hütte Schweden', q: 'Slätbaken', ll: [58.47, 16.45], c: 'Slätbaken', f: ['Bucht direkt vor der Hütte, vom Göta-Kanal bis Stegeborg', 'Weniger Fische als in den Schären, dafür größere Hechte', 'Hecht, Barsch und Zander', 'Flaches Wasser mit Schilf, 1–4 m Tiefe absuchen', 'Hecht: nur 40–75 cm entnehmen, Zander ab 45 cm'] },
+  { t: 'Angelplatz Korsfjord', p: 'Hütte Norwegen', q: 'Korsfjorden', ll: [60.17, 5.17], c: 'Korsfjorden Hordaland', f: ['Fjord zwischen Sotra und Austevoll', 'Viele gute Strecken zum Bootsangeln', 'Seelachs und Pollack an den Kanten', 'Leng und Lumb in der Tiefe', 'Entfernung per Boot ab der Hütte vorher prüfen'] },
+  { t: 'Angelplatz Marsteinen – Leuchtturm am offenen Meer', p: 'Hütte Norwegen', q: 'Marstein fyr', ll: [60.13, 5.012], c: 'Marstein fyr', f: ['Von Anglern oft empfohlen: Marstein, Tekslo und Golta', 'Große Pollack, Leng und Lumb', 'Liegt am Ausgang des Korsfjords zum offenen Meer', 'Achtung: nur bei ruhigem Wetter, lange Anfahrt per Boot', 'Entfernung ab der Hütte vorher prüfen'] },
+  { t: 'Angelplatz Golta und Tekslo', p: 'Hütte Norwegen', q: 'Golta', ll: [60.22, 5.0], c: 'Golta Sotra', f: ['Inseln vor der Südwestküste von Sotra', 'Pollack und Seelachs an den Schären', 'Makrele im Sommer in der Strömung', 'Achtung: offene Lage, Wind und Seegang prüfen'] },
+  { t: 'Angelplatz Austefjord – Seelachs mit kleinen Pilkern', p: 'Hütte Norwegen', q: 'Austefjorden Sotra', ll: [60.2, 5.13], c: 'Austefjorden Sund', f: ['Geschützter Fjord im Süden von Sotra', 'Seelachs am Fjordende mit kleinen Pilkern', 'Gute Wahl bei Wind, wenn es draußen zu rau ist'] },
 ];
 // Wieder entfernt, weil sie nicht zum Fokus passen (Abenteuer, Angeln, Wandern, Klettern, Filmen, Sauna)
 const REMOVED = ['Schloss Kalmar', 'Söderköping: Göta-Kanal und Eisdiele', 'Norrköping: Industrielandschaft am Wasser', 'Tierpark Kolmården', 'Schleusentreppe Berg am Göta-Kanal', 'Stockholm: Altstadt und Vasa-Museum', 'Schloss Örebro', 'Vigelandpark', 'Stabkirche Heddal', 'Stabkirche Røldal', 'Hardangerbrücke', 'Bergen: Bryggen und Fischmarkt', 'Telavåg: Nordsee-Museum und Küste', 'Glesvær – altes Handelsdorf', 'Miniatur Wunderland', 'Alter Elbtunnel und Landungsbrücken', 'Oslo: Oper und Hafenpromenade'];
@@ -62,7 +67,7 @@ if (cmd === 'lookup') {
   const out = [];
   for (const i of IDEAS) {
     const known = old.find(o => o.title === i.t);
-    if (known) { out.push(known); continue; }
+    if (known) { out.push({ ...known, features: i.f }); continue; }
     if (i.c) {
       const j = await get(`https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=4&gsrsearch=${encodeURIComponent(i.c + ' filetype:bitmap')}&prop=imageinfo&iiprop=url&iiurlwidth=1280`).catch(() => null);
       i.img = Object.values(j?.query?.pages || {}).sort((a, b) => a.index - b.index).map(p => p.imageinfo?.[0]?.thumburl?.split('?')[0]).filter(u => /\.jpe?g$/i.test(u || '') && !/kort|map|karte/i.test(u)).slice(0, 2);
@@ -85,7 +90,11 @@ if (cmd === 'lookup') {
   const trip = await get(api), have = new Set(trip.items.map(i => i.title));
   let n = 0;
   for (const { parent, ...i } of JSON.parse(readFileSync(FILE))) {
-    if (have.has(i.title)) continue;
+    const cur = trip.items.find(x => x.title === i.title);
+    if (cur) {
+      if (cur.author === 'Claude' && cur.features !== i.features.join('\n')) { const { id, trip_id, ...b } = cur; await fetch(`${api}/items/${id}`, { method: 'PUT', body: JSON.stringify({ ...b, images: (b.images || '').split('\n').filter(Boolean), features: i.features }) }); console.log('aktualisiert:', i.title); }
+      continue;
+    }
     const p = parent && trip.items.find(x => x.title.startsWith(parent));
     if (parent && !p) { console.log('Aufenthalt fehlt:', parent); continue; }
     const r = await fetch(`${api}/items`, { method: 'POST', body: JSON.stringify({ ...i, parent_id: p?.id ?? null }) });

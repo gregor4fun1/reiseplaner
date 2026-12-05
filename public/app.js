@@ -103,6 +103,13 @@ const isAdmin = () => trip.role === 'admin';
 const me = () => localStorage.me || (localStorage.me = (prompt('Dein Name (steht an deinen Einträgen):') || '').trim().slice(0, 50));
 const parentOf = i => i.parent_id && trip.items.find(p => p.id === i.parent_id);
 const imgs = i => (i.images || '').split('\n').filter(Boolean);
+// Kleinere Fassung eines Bildes laden, wo der Anbieter das kann (Wikimedia, Stugknuten); spart am Handy viele Megabyte.
+const thumb = (src, w) => src
+  .replace(/^https:\/\/upload\.wikimedia\.org\/(wikipedia\/commons)\/(\w\/\w\w\/)([^/?]+\.jpe?g)$/i, (m, a, b, f) => (w <= 120 ? `https://thumb.wikimedia.org/${a}/thumb/${b}${f}/${w}px-${f}` : m))
+  .replace(/(thumb\.wikimedia\.org\/.+\/)\d+px-/, `$1${w}px-`)
+  .replace(/(stugknuten\.com\/img\/[^?]+)\?.*/, `$1?w=${w}&h=${w}&fit=max`);
+// Bild mit kleiner Fassung; klappt die nicht, das Original, sonst weg damit.
+const pic = (src, w, lost) => el('img', { src: thumb(src, w), alt: '', loading: 'lazy', decoding: 'async', referrerPolicy: 'no-referrer', onerror() { if (this.src !== src) this.src = src; else { this.remove(); lost?.(); } } });
 const kindLabel = i => (i.parent_id ? 'Tagesausflug' : KINDS[i.kind][0]);
 
 async function load() {
@@ -142,19 +149,19 @@ function badge(i, cls = '') {
   const src = imgs(i)[0];
   if (src) {
     d.classList.add('photo');
-    d.append(el('img', { src, alt: '', referrerPolicy: 'no-referrer', onerror() { this.remove(); d.classList.remove('photo'); } }));
+    d.append(pic(src, 120, () => d.classList.remove('photo')));
   }
   return d;
 }
 
-function strip(i) {
+function strip(i, w = 500) {
   const list = imgs(i);
-  return list.length ? el('div', { className: 'strip' }, ...list.map(src => el('img', { src, alt: '', loading: 'lazy', referrerPolicy: 'no-referrer', onerror() { this.remove(); } }))) : null;
+  return list.length ? el('div', { className: 'strip' }, ...list.map(src => pic(src, w))) : null;
 }
 
 // Galerie der Leseansicht: ein Bild pro Seite, wischen oder Pfeile, Zähler.
-function gallery(i) {
-  const s = strip(i);
+function gallery(i, w = 960) {
+  const s = strip(i, w);
   if (!s || s.children.length < 2) return s || '';
   const count = el('span', { className: 'count' });
   const show = () => { count.textContent = `${Math.round(s.scrollLeft / s.clientWidth) + 1 || 1} / ${s.children.length}`; };
@@ -171,7 +178,7 @@ const openStays = new Set(); // aufgeklappte Aufenthalte, bleibt beim Neuzeichne
 // Bilder groß über den ganzen Bildschirm, beim angeklickten Bild beginnend.
 function zoom(i, n) {
   const d = $('#photoDlg');
-  d.replaceChildren(el('button', { type: 'button', className: 'close', ariaLabel: 'Schließen', textContent: '×', onclick: () => d.close() }), gallery(i));
+  d.replaceChildren(el('button', { type: 'button', className: 'close', ariaLabel: 'Schließen', textContent: '×', onclick: () => d.close() }), gallery(i, 1280));
   d.showModal();
   const s = d.querySelector('.strip');
   s.scrollLeft = n * s.clientWidth;
@@ -224,7 +231,7 @@ function render() {
     const size = i.kind === 'unterkunft' ? 56 : i.parent_id ? 40 : 48;
     L.marker([i.lat, i.lon], {
       icon: L.divIcon({ html: badge(i), className: '', iconSize: [size, size], iconAnchor: [size / 2, size / 2], popupAnchor: [0, -size / 2] }),
-      title: i.title, alt: i.title, zIndexOffset: i.kind === 'unterkunft' ? 1000 : 0,
+      title: i.title, alt: i.title, zIndexOffset: i.kind === 'unterkunft' ? 1000 : i.date ? 0 : -1000, // Ideen liegen unter den Stationen
     }).bindPopup(() => card(i), { minWidth: 280, maxWidth: 280, autoPanPaddingTopLeft: [16, 90], autoPanPaddingBottomRight: [16, 16] }).addTo(layer);
   }
   if (!fitted && located.length) {
@@ -403,6 +410,9 @@ function openTrip() {
   L.control.attribution({ position: 'bottomleft', prefix: false }).addTo(map);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
   layer = L.layerGroup().addTo(map);
+  // Weit herausgezoomt werden Ideen zu kleinen Punkten, damit die Route sichtbar bleibt.
+  const far = () => $('#map').classList.toggle('far', map.getZoom() < 8);
+  map.on('zoomend', far); far();
   map.on('click', e => {
     if (!picking) return;
     const p = e.latlng.wrap();
