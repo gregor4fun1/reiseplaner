@@ -200,12 +200,13 @@ function row(i, sub) {
 
 // Karte, die sich beim Klick auf einen Marker öffnet: Bilder, Text, Knopf zum Eintrag.
 function card(i) {
-  return el('div', { className: 'card' }, strip(i), el('div', { className: 'cardBody' },
+  // Die ganze Karte öffnet den Eintrag, nur der Website-Link nicht.
+  return el('div', { className: 'card', onclick: e => { if (!e.target.closest('a')) { map.closePopup(); openItem(i); } } }, strip(i), el('div', { className: 'cardBody' },
     el('h3', { textContent: i.title }),
     el('p', { className: 'meta', textContent: [kindLabel(i), when(i), i.place].filter(Boolean).join(' · ') }),
     (i.features || i.note) && el('p', { className: 'note', textContent: i.features ? i.features.split('\n').slice(0, 4).map(euro).join(' · ') : euro(i.note) }),
     i.url && el('a', { href: i.url, target: '_blank', rel: 'noopener noreferrer', textContent: 'Website öffnen' }),
-    el('button', { type: 'button', className: 'primary wide', textContent: 'Details', onclick: () => { map.closePopup(); openItem(i); } })));
+    el('button', { type: 'button', className: 'primary wide', textContent: 'Details' })));
 }
 
 function render() {
@@ -432,7 +433,17 @@ function openTrip() {
   $('#itemDlg').onclick = e => { if (e.target === e.currentTarget && reading) e.currentTarget.close(); };
   $('#shareDlg').onclick = e => { if (e.target === e.currentTarget) e.currentTarget.close(); };
   $('#itemImgs').onclick = e => { if (reading && e.target.tagName === 'IMG') zoom(draft, [...e.target.parentNode.children].indexOf(e.target)); };
-  $('#photoDlg').onclick = e => { if (!e.target.closest('img, button')) e.currentTarget.close(); };
+  // Schließen bei Klick neben das Bild. Das img-Element füllt die ganze Fläche, das sichtbare Bild nur einen Teil davon.
+  $('#photoDlg').onclick = e => {
+    const t = e.target;
+    if (t.closest('button')) return;
+    if (t.tagName === 'IMG' && t.naturalWidth) {
+      const r = t.getBoundingClientRect(), k = Math.min(r.width / t.naturalWidth, r.height / t.naturalHeight);
+      const dx = Math.abs(e.clientX - (r.left + r.width / 2)), dy = Math.abs(e.clientY - (r.top + r.height / 2));
+      if (dx <= t.naturalWidth * k / 2 && dy <= t.naturalHeight * k / 2) return;
+    }
+    e.currentTarget.close();
+  };
   $('#photoDlg').onkeydown = e => { const s = e.currentTarget.querySelector('.strip'), dir = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (dir) s.scrollBy({ left: dir * s.clientWidth, behavior: 'smooth' }); };
   $('#edit').onclick = () => { reading = false; showDraft(); };
   $('#search').onclick = search;

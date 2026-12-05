@@ -222,3 +222,5 @@ dialog::backdrop { background: rgb(0 0 0 / .45); }
   body[data-view="map"] #trip > header { display: none; }
   body[data-view="map"] .banner { top: var(--top); }
 }
+
+.card { cursor: pointer; }
