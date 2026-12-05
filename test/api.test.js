@@ -87,7 +87,7 @@ test('Eingaben werden geprüft', async () => {
   for (const bad of [
     { ...item, title: ' ' }, { ...item, kind: 'x' }, { ...item, lat: 91 }, { ...item, lon: undefined },
     { ...item, date: '2.7.2027' }, { ...item, end_date: '2027-07-01' }, { ...item, url: 'javascript:alert(1)' },
-    { ...item, date: null }, { ...item, note: 5 },
+    { ...item, date: null }, { ...item, note: 5 }, { ...item, features: Array(31).fill('x') }, { ...item, features: 'x'.repeat(81) },
   ]) assert.equal((await call(e, 'POST', `/${t.adminKey}/items`, bad)).status, 400, JSON.stringify(bad));
   assert.equal((await call(e, 'POST', `/${t.adminKey}/items`, { title: 'Idee', kind: 'sonstiges' })).status, 201);
   assert.equal((await call(e, 'POST', '', { name: '' })).status, 400);
@@ -103,6 +103,7 @@ test('Tagesausflüge gehören zu einem Aufenthalt, Bilder werden geprüft', asyn
   const made = await call(e, 'POST', items, trip);
   assert.equal(made.status, 201);
   assert.equal(made.data.images, 'https://x.test/a.jpg\nhttps://x.test/b.jpg');
+  assert.equal((await call(e, 'POST', items, { ...trip, features: ['Sauna', ' Boot ', ''] })).data.features, 'Sauna\nBoot');
   for (const bad of [
     { ...trip, parent_id: other.id }, { ...trip, parent_id: 999 }, { ...trip, kind: 'unterkunft' },
     { ...trip, images: 'javascript:alert(1)' }, { ...trip, images: Array(7).fill('https://x.test/a.jpg') },

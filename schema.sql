@@ -21,6 +21,7 @@ CREATE TABLE IF NOT EXISTS items (
   author TEXT,
   images TEXT,        -- Bild-Links, einer pro Zeile
   parent_id INTEGER,  -- Aufenthalt, zu dem ein Tagesausflug gehört
+  features TEXT,      -- Ausstattung, ein Punkt pro Zeile
   leg TEXT            -- Weiterfahrt zur nächsten Station: faehre, flug, zug; leer = Auto
 );
 CREATE INDEX IF NOT EXISTS items_trip ON items(trip_id);

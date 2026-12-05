@@ -1,5 +1,5 @@
 const KINDS = ['unterkunft', 'aktivitaet', 'fahrt', 'sonstiges'];
-const FIELDS = ['title', 'kind', 'place', 'lat', 'lon', 'date', 'end_date', 'time', 'note', 'url', 'author', 'images', 'parent_id', 'leg'];
+const FIELDS = ['title', 'kind', 'place', 'lat', 'lon', 'date', 'end_date', 'time', 'note', 'url', 'author', 'images', 'features', 'parent_id', 'leg'];
 const LEGS = ['faehre', 'flug', 'zug']; // Weiterfahrt zur nächsten Station, sonst Auto
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const TIME = /^\d{2}:\d{2}$/;
@@ -20,6 +20,7 @@ function cleanItem(b) {
     date: s(b.date, 10), end_date: s(b.end_date, 10), time: s(b.time, 5),
     note: s(b.note, 5000), url: s(b.url, 2000), author: s(b.author, 50),
     images: s(Array.isArray(b.images) ? b.images.join('\n') : b.images, 3000), parent_id: b.parent_id ?? null, leg: s(b.leg, 10),
+    features: s(Array.isArray(b.features) ? b.features.join('\n') : b.features, 2000),
   };
   if (Object.values(it).includes(undefined)) return 'Ein Feld ist zu lang oder hat den falschen Typ';
   if (!it.title) return 'Titel fehlt';
@@ -36,6 +37,11 @@ function cleanItem(b) {
     const list = it.images.split('\n').map(u => u.trim()).filter(Boolean);
     if (list.length > 6 || list.some(u => !/^https?:\/\/\S+$/i.test(u))) return 'Bilder: höchstens 6 Links, je einer pro Zeile, mit http:// oder https://';
     it.images = list.join('\n') || null;
+  }
+  if (it.features) {
+    const list = it.features.split('\n').map(x => x.trim()).filter(Boolean);
+    if (list.length > 30 || list.some(x => x.length > 80)) return 'Informationen: höchstens 30 Punkte, je einer pro Zeile, höchstens 80 Zeichen';
+    it.features = list.join('\n') || null;
   }
   if (it.leg && !LEGS.includes(it.leg)) return 'Weiterfahrt muss faehre, flug oder zug sein (leer = Auto)';
   if (it.parent_id !== null && !Number.isInteger(it.parent_id)) return 'Ungültiger Aufenthalt';

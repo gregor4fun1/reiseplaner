@@ -6,6 +6,7 @@ const itemProps = {
   kind: { type: 'string', enum: ['unterkunft', 'aktivitaet', 'fahrt', 'sonstiges'], description: 'unterkunft = Aufenthalt über mehrere Tage (Hütte, Fahrziel) mit date und end_date' },
   parent_id: { type: 'number', description: 'ID eines Aufenthalts (kind unterkunft). Macht den Eintrag zum Tagesausflug von dort.' },
   images: { type: 'array', items: { type: 'string' }, maxItems: 6, description: 'Bild-Links (http/https), höchstens 6. Das erste Bild wird der Marker auf der Karte.' },
+  features: { type: 'array', items: { type: 'string' }, maxItems: 30, description: 'Das Wichtigste als kurze Punkte statt Fließtext, je höchstens 80 Zeichen: Ausstattung einer Unterkunft ("Sauna", "Boot mit 50 PS", "WLAN"), Dauer, Preis, Hinweise. Wird im Eintrag als Liste mit Symbolen gezeigt; Beträge in SEK, NOK, DKK, PLN, CHF, GBP, USD werden automatisch in Euro umgerechnet. note nur für das, was nicht in Punkte passt.' },
   leg: { type: 'string', enum: ['faehre', 'flug', 'zug', ''], description: 'Womit es von diesem Eintrag zur nächsten Station weitergeht. Leer = Auto (Straßenroute). Bei faehre, flug, zug wird keine Autoroute berechnet.' },
   place: { type: 'string', description: 'Ortsname' },
   lat: { type: 'number' }, lon: { type: 'number' },

@@ -7,8 +7,51 @@ const KINDS = {
   fahrt: ['Fahrt', '#0071e3', 'M4 11h12.2l-4.6-4.6L13 5l7 7-7 7-1.4-1.4 4.6-4.6H4z'],
   sonstiges: ['Sonstiges', '#a05a00', 'M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.500a2.500 2.500 0 1 1 0-5 2.500 2.500 0 0 1 0 5z'],
 };
+// Symbole für die Punkteliste (Strichzeichnung 24x24). Erster Treffer gewinnt, sonst ein Häkchen.
+const ICONS = [
+  [/haustier/i, 'M12 20c-3 0-5-1.500-5-3.500S9.500 12 12 12s5 2.500 5 4.500S15 20 12 20zM6 10.500h.01M9.500 6.500h.01M14.500 6.500h.01M18 10.500h.01'],
+  [/achtung|verbot|genehmigung|registrier|nichtraucher/i, 'M12 3 2 20h20zM12 10v4M12 17h.01'],
+  [/sauna|whirlpool/i, 'M5 20h14M7 20v-6h10v6M9 10c-1-1.500 1-2.500 0-4M12 10c-1-1.500 1-2.500 0-4M15 10c-1-1.500 1-2.500 0-4'],
+  [/boot|fähre|fjord line|unity line|kabine|an bord/i, 'M4 15h16l-2 4H6zM12 4v8M12 5l5 7h-5'],
+  [/angel|fisch|filetier|echolot/i, 'M3 12c3-5 9-6 13-2l4-3v10l-4-3c-4 4-10 3-13-2zM8 11h.01'],
+  [/wlan|wi-?fi|internet/i, 'M3 9.500a13 13 0 0 1 18 0M6 13a9 9 0 0 1 12 0M9 16.500a4.500 4.500 0 0 1 6 0M12 20h.01'],
+  [/€|\b(SEK|NOK|DKK|PLN|CHF|GBP|USD)\b|preis|reinigung/i, 'M3 12V4h8l10 10-8 8zM7.500 8h.01'],
+  [/bett|schlafzimmer|übernachtung|unterkunft|nacht/i, 'M3 18v-7h13a5 5 0 0 1 5 5v2M3 7v11M3 18h18M7 11V9h4v2'],
+  [/person|erwachsene/i, 'M12 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM5 20a7 7 0 0 1 14 0'],
+  [/küche|geschirr|mikrowelle|kühl|gefrier|kaffee|essen|restaurant/i, 'M7 3v8M5 3v4a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 1-3 4-3 7h3zM17 3v18'],
+  [/waschmaschine/i, 'M5 3h14v18H5zM5 8h14M12 18a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM8 5.500h.01'],
+  [/dusche|wc|bade|strand|steg/i, 'M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0'],
+  [/\btv\b|fernseh/i, 'M3 5h18v12H3zM8 21h8M12 17v4'],
+  [/grill|kamin|heizung/i, 'M12 21a6 6 0 0 0 6-6c0-4-3-6-4-9-1 2-2 3-3 3-.5-1.500-.5-2.500 0-4-3 2-5 6-5 10a6 6 0 0 0 6 6z'],
+  [/klima/i, 'M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z'],
+  [/terrasse|garten|sonnen/i, 'M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500 19 19M5 19l1.500-1.500M17.500 6.500 19 5'],
+  [/film|foto|aufnahme|drohne|blick/i, 'M3 8h4l2-3h6l2 3h4v11H3zM12 17a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7z'],
+  [/wander|tour|kletter|niveau|fels|gesichert|ausflug/i, 'M2 20 9 7l4 7 2-3 7 9z'],
+  [/einkauf/i, 'M3 4h2l2.500 11h10L20 7H6.500M9 20h.01M17 20h.01'],
+  [/buchen|prüfen|anfragen|kombinier|offen/i, 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4'],
+  [/\bm²/i, 'M4 4h16v16H4zM4 9h3M4 14h3M9 20v-3M14 20v-3'],
+  [/parkplatz|\bkm\b|fahrt|diesel|route|strecke|weiter|→/i, 'M5 11l1.500-5h11L19 11M3 17v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4zM6 17v2M18 17v2M7 14h.01M17 14h.01'],
+  [/\bh\b|\bmin\b|uhr|ankunft|abfahrt|tag/i, 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2'],
+  [/./, 'm5 12.500 4.500 4.500L19 7.500'],
+];
+const icon = text => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONS.find(([re]) => re.test(text))[1]}"/></svg>`;
+
+// Fremdwährungen: Betrag in Euro dahinter setzen. Kurse einmal am Tag von der EZB (frankfurter.dev), sonst die letzten bekannten.
+let fx = { SEK: 11.24, NOK: 10.75, DKK: 7.47, PLN: 4.45, CHF: 0.92, GBP: 0.83, USD: 1.08 };
+try {
+  const c = JSON.parse(localStorage.fx || 'null');
+  if (c) fx = c.rates;
+  if (!c || Date.now() - c.at > 864e5) fetch('https://api.frankfurter.dev/v1/latest?base=EUR&symbols=' + Object.keys(fx)).then(r => r.json()).then(j => { if (j.rates) { fx = j.rates; localStorage.fx = JSON.stringify({ at: Date.now(), rates: fx }); } }).catch(() => {});
+} catch { /* ohne Speicher bleiben die festen Kurse */ }
+const NUM = String.raw`\d{1,3}(?:[. ]\d{3})+|\d+`;
+const MONEY = new RegExp(String.raw`(${NUM})(?:\s?[–-]\s?(${NUM}))?\s?(SEK|NOK|DKK|PLN|CHF|GBP|USD)\b`, 'g');
+function euro(text) {
+  const eur = (n, cur) => { const v = Number(n.replace(/[. ]/g, '')) / fx[cur]; return Math.round(v >= 100 ? v / 10 : v) * (v >= 100 ? 10 : 1); };
+  return text.replace(MONEY, (m, a, b, cur) => `${m} (≈ ${eur(a, cur).toLocaleString('de-DE')}${b ? '–' + eur(b, cur).toLocaleString('de-DE') : ''} €)`);
+}
+
 const LEGS = { faehre: 'Fähre', flug: 'Flug', zug: 'Zug' };
-const FORM_FIELDS = ['title', 'kind', 'date', 'end_date', 'time', 'note', 'url', 'images', 'leg'];
+const FORM_FIELDS = ['title', 'kind', 'date', 'end_date', 'time', 'note', 'url', 'images', 'features', 'leg'];
 const key = location.hash.slice(1);
 const saved = () => { try { return JSON.parse(localStorage.trips || '{}'); } catch { return {}; } };
 const msg = x => (x.status ? x.message : 'Keine Verbindung. Bitte später noch einmal versuchen.');
@@ -54,7 +97,7 @@ function start() {
 
 // ---------- Reiseseite ----------
 
-let trip, last = '', map, layer, fitted = false, gen = 0, draft = null, picking = false, timer;
+let trip, last = '', map, layer, fitted = false, gen = 0, draft = null, reading = false, picking = false, timer;
 const routes = new Map();
 const isAdmin = () => trip.role === 'admin';
 const me = () => localStorage.me || (localStorage.me = (prompt('Dein Name (steht an deinen Einträgen):') || '').trim().slice(0, 50));
@@ -87,7 +130,7 @@ function span(a, b) { // alle Tage von a bis b, höchstens 60
 const date = (d, opts) => new Date(d + 'T12:00:00').toLocaleDateString('de-AT', opts);
 const fmtDay = d => date(d, { weekday: 'short', day: 'numeric', month: 'long' });
 const fmtShort = d => date(d, { day: 'numeric', month: 'short' });
-const fmtDur = m => `${Math.floor(m / 60)} h ${Math.round(m % 60)} min`;
+const fmtDur = m => (m >= 60 ? `${Math.floor(m / 60)} h ` : '') + `${Math.round(m % 60)} min`;
 const clock = i => i.time || '99';
 const when = i => (i.date ? fmtShort(i.date) + (i.end_date ? ' bis ' + fmtShort(i.end_date) : '') + (i.time ? ', ' + i.time : '') : 'Idee');
 
@@ -109,13 +152,43 @@ function strip(i) {
   return list.length ? el('div', { className: 'strip' }, ...list.map(src => el('img', { src, alt: '', loading: 'lazy', referrerPolicy: 'no-referrer', onerror() { this.remove(); } }))) : null;
 }
 
-function row(i) {
-  const meta = [kindLabel(i), i.end_date && 'bis ' + fmtShort(i.end_date), i.place, i.author && 'von ' + i.author].filter(Boolean).join(' · ');
+// Galerie der Leseansicht: ein Bild pro Seite, wischen oder Pfeile, Zähler.
+function gallery(i) {
+  const s = strip(i);
+  if (!s || s.children.length < 2) return s || '';
+  const count = el('span', { className: 'count' });
+  const show = () => { count.textContent = `${Math.round(s.scrollLeft / s.clientWidth) + 1 || 1} / ${s.children.length}`; };
+  const arrow = (dir, cls, label) => el('button', { type: 'button', className: cls, ariaLabel: label, textContent: dir < 0 ? '‹' : '›', onclick: () => s.scrollBy({ left: dir * s.clientWidth, behavior: 'smooth' }) });
+  s.onscroll = show; show();
+  return el('div', { className: 'gallery' }, s, arrow(-1, 'prev', 'Vorheriges Bild'), arrow(1, 'next', 'Nächstes Bild'), count);
+}
+
+const nights = i => { const n = i.end_date ? span(i.date, i.end_date).length - 1 : 0; return n > 0 ? `${n} ${n === 1 ? 'Nacht' : 'Nächte'}` : ''; };
+const kids = p => trip.items.filter(i => i.parent_id === p.id).sort((a, b) => ((a.date || '9') + clock(a)).localeCompare((b.date || '9') + clock(b)) || a.id - b.id);
+const openStays = new Set(); // aufgeklappte Aufenthalte, bleibt beim Neuzeichnen erhalten
+
+// Eine Zeile im Plan. Aufenthalte sind eine farbige Karte, ihre Ausflüge und Ideen klappen darunter auf.
+// Bilder groß über den ganzen Bildschirm, beim angeklickten Bild beginnend.
+function zoom(i, n) {
+  const d = $('#photoDlg');
+  d.replaceChildren(el('button', { type: 'button', className: 'close', ariaLabel: 'Schließen', textContent: '×', onclick: () => d.close() }), gallery(i));
+  d.showModal();
+  const s = d.querySelector('.strip');
+  s.scrollLeft = n * s.clientWidth;
+}
+
+function row(i, sub) {
+  const stay = i.kind === 'unterkunft';
+  const meta = [sub && (i.date ? fmtDay(i.date) : 'Idee'), i.end_date && `${fmtShort(i.date)} bis ${fmtShort(i.end_date)}`, nights(i), i.place].filter(Boolean).join(' · ');
   const leg = el('p', { className: 'leg' });
   leg.dataset.leg = i.id;
-  return el('li', {}, el('button', { type: 'button', className: 'item', onclick: () => openItem(i) },
+  const list = stay ? kids(i) : [];
+  const more = list.length && el('details', { open: openStays.has(i.id), ontoggle() { openStays[this.open ? 'add' : 'delete'](i.id); } },
+    el('summary', { textContent: list.length === 1 ? '1 Ausflug oder Idee' : `${list.length} Ausflüge und Ideen` }),
+    el('ul', {}, ...list.map(k => row(k, true))));
+  return el('li', { className: stay ? 'stay' : i.kind }, el('button', { type: 'button', className: 'item', onclick: () => openItem(i) },
     badge(i, 'rowpin'),
-    el('span', {}, el('strong', { textContent: (i.time ? i.time + ' ' : '') + i.title }), el('small', { textContent: meta }))), leg);
+    el('span', {}, el('strong', { textContent: (i.time ? i.time + ' ' : '') + i.title }), el('small', { textContent: meta }))), more, leg);
 }
 
 // Karte, die sich beim Klick auf einen Marker öffnet: Bilder, Text, Knopf zum Eintrag.
@@ -123,9 +196,9 @@ function card(i) {
   return el('div', { className: 'card' }, strip(i), el('div', { className: 'cardBody' },
     el('h3', { textContent: i.title }),
     el('p', { className: 'meta', textContent: [kindLabel(i), when(i), i.place].filter(Boolean).join(' · ') }),
-    i.note && el('p', { className: 'note', textContent: i.note }),
+    (i.features || i.note) && el('p', { className: 'note', textContent: i.features ? i.features.split('\n').slice(0, 4).map(euro).join(' · ') : euro(i.note) }),
     i.url && el('a', { href: i.url, target: '_blank', rel: 'noopener noreferrer', textContent: 'Website öffnen' }),
-    el('button', { type: 'button', className: 'primary wide', textContent: isAdmin() ? 'Bearbeiten' : 'Details', onclick: () => { map.closePopup(); openItem(i); } })));
+    el('button', { type: 'button', className: 'primary wide', textContent: 'Details', onclick: () => { map.closePopup(); openItem(i); } })));
 }
 
 function render() {
@@ -135,24 +208,15 @@ function render() {
   document.body.classList.toggle('viewer', !isAdmin());
 
   const dated = trip.items.filter(i => i.date).sort((a, b) => (a.date + clock(a)).localeCompare(b.date + clock(b)) || a.id - b.id);
-  const stays = dated.filter(i => i.kind === 'unterkunft' && i.end_date);
-  // Ein Aufenthalt steht einmal am Anreisetag; jeder seiner Tage bekommt eine eigene Überschrift für die Tagesausflüge.
+  // Tagesausflüge und Ideen zu einem Aufenthalt stehen aufklappbar bei ihm, nicht in der Tagesliste.
   const days = new Map();
-  for (const s of stays) for (const d of span(s.date, s.end_date)) days.set(d, []);
-  for (const i of dated) days.set(i.date, [...(days.get(i.date) || []), i]);
-  $('#days').replaceChildren(...[...days.keys()].sort().flatMap(d => {
-    const base = stays.filter(s => s.date <= d && d <= s.end_date).map(s => s.title).join(', ');
-    return [el('h3', {}, fmtDay(d), base && el('small', { textContent: base })), el('ul', {}, ...days.get(d).map(row))];
-  }));
+  for (const i of dated.filter(i => !parentOf(i))) days.set(i.date, [...(days.get(i.date) || []), i]);
+  $('#days').replaceChildren(...[...days.keys()].sort().flatMap(d => [el('h3', { textContent: fmtDay(d) }), el('ul', {}, ...days.get(d).map(i => row(i)))]));
   if (!dated.length) $('#days').append(el('p', { className: 'foot', textContent: 'Noch nichts geplant. Einträge mit Datum erscheinen hier.' }));
 
-  const groups = new Map();
-  for (const i of trip.items.filter(i => !i.date)) {
-    const p = parentOf(i), k = p ? `Rund um ${p.title}` : '';
-    groups.set(k, [...(groups.get(k) || []), i]);
-  }
-  $('#ideas').replaceChildren(...[...groups].sort(([a], [b]) => a.localeCompare(b)).flatMap(([k, list]) => [k && el('h3', { textContent: k }), el('ul', {}, ...list.map(row))].filter(Boolean)));
-  if (!groups.size) $('#ideas').append(el('p', { className: 'foot', textContent: 'Noch keine Ideen. Einträge ohne Datum erscheinen hier.' }));
+  const loose = trip.items.filter(i => !i.date && !parentOf(i));
+  $('#ideas').replaceChildren(el('ul', {}, ...loose.map(i => row(i))));
+  if (!loose.length) $('#ideas').append(el('p', { className: 'foot', textContent: 'Noch keine Ideen. Einträge ohne Datum erscheinen hier.' }));
 
   layer.clearLayers();
   const located = trip.items.filter(i => i.lat != null);
@@ -197,8 +261,8 @@ async function drawRoute(chain, spokes) {
     if (other(n)) {
       // Dauer aus Abfahrt und Ankunft, wenn beide eine Uhrzeit haben.
       const min = a.time && b.time ? (Date.parse(`${b.date}T${b.time}Z`) - Date.parse(`${a.date}T${a.time}Z`)) / 6e4 : 0;
-      out.textContent = `↓ ${LEGS[a.leg]}${min > 0 ? ' · ' + fmtDur(min) : ''} bis ${b.title}`;
-    } else if (r) out.textContent = spoke ? `${Math.round(r.km)} km · ${fmtDur(r.min)} ab ${a.title}` : `↓ ${Math.round(r.km)} km · ${fmtDur(r.min)} bis ${b.title}`;
+      out.textContent = `↓ ${LEGS[a.leg]}${min > 0 ? ' · ' + fmtDur(min) : ''}`;
+    } else if (r) out.textContent = `${spoke ? '' : '↓ '}${Math.round(r.km)} km · ${fmtDur(r.min)}${spoke ? ' Fahrt ab hier' : ''}`;
   });
 }
 
@@ -206,7 +270,33 @@ async function drawRoute(chain, spokes) {
 
 function openItem(i) {
   draft = i ? { ...i } : { kind: 'aktivitaet' };
+  reading = !!i; // vorhandene Einträge zuerst lesen, bearbeiten erst auf Wunsch
   showDraft();
+}
+
+// Leseansicht: ganzer Titel, ganze Notiz, nur Zeilen, die etwas sagen.
+function view(i) {
+  const long = d => date(d, { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' });
+  const line = (k, v) => v && el('p', { className: 'rowText' }, el('span', { textContent: k }), el('strong', { textContent: v }));
+  // Punkte mit Geldbetrag stehen als Kosten oben im Kasten, der Rest in der Liste.
+  const pts = (i.features || '').split('\n').filter(Boolean), isCost = x => /€|\b(SEK|NOK|DKK|PLN|CHF|GBP|USD)\b/.test(x);
+  const rest = pts.filter(x => !isCost(x));
+  const rows = [
+    line('Wann', i.date ? long(i.date) + (i.end_date ? ' bis ' + long(i.end_date) : '') + (i.time ? ', ' + i.time + ' Uhr' : '') : 'Idee, noch ohne Datum'),
+    line('Dauer', nights(i)),
+    line('Ort', i.place || (i.lat != null && 'Punkt auf der Karte')),
+    line('Ausflug ab', parentOf(i)?.title),
+    line('Weiter mit', LEGS[i.leg]),
+    line('Kosten', pts.filter(isCost).map(euro).join('\n')),
+  ];
+  return [
+    el('h3', { textContent: i.title }),
+    el('div', { className: 'group' }, ...rows),
+    rest.length && el('h4', { textContent: 'Informationen' }),
+    rest.length && el('ul', { className: 'features' }, ...rest.map(x => el('li', { innerHTML: icon(x) }, euro(x)))),
+    i.note && el('h4', { textContent: 'Notiz' }),
+    i.note && el('p', { className: 'note', textContent: euro(i.note) }),
+  ].filter(Boolean);
 }
 
 function showPlace() {
@@ -227,8 +317,11 @@ function showDraft() {
   for (const n of FORM_FIELDS) f.elements[n].value = draft[n] ?? '';
   f.elements.q.value = '';
   f.elements.fields.disabled = !isAdmin();
-  $('#itemHead').textContent = draft.id ? draft.title : 'Neuer Eintrag';
-  $('#itemImgs').replaceChildren(strip(draft) || '');
+  if (!isAdmin()) reading = true;
+  $('#itemDlg').classList.toggle('reading', reading);
+  $('#itemHead').textContent = reading ? kindLabel(draft) : draft.id ? 'Bearbeiten' : 'Neuer Eintrag';
+  $('#itemImgs').replaceChildren(reading ? gallery(draft) : strip(draft) || '');
+  $('#itemView').replaceChildren(...(reading ? view(draft) : []));
   $('#urlOpen').hidden = !draft.url;
   $('#urlOpen').href = draft.url || '';
   $('#itemBy').textContent = draft.author ? `Eingetragen von ${draft.author}` : '';
@@ -325,6 +418,13 @@ function openTrip() {
   $('#itemForm').elements.parent_id.onchange = () => { $('#legRow').hidden = !!$('#itemForm').elements.parent_id.value; };
   $('#itemClose').onclick = () => $('#itemDlg').close();
   $('#del').onclick = deleteItem;
+  // Klick neben das Blatt schließt es; beim Bearbeiten nicht, damit keine Eingabe verloren geht.
+  $('#itemDlg').onclick = e => { if (e.target === e.currentTarget && reading) e.currentTarget.close(); };
+  $('#shareDlg').onclick = e => { if (e.target === e.currentTarget) e.currentTarget.close(); };
+  $('#itemImgs').onclick = e => { if (reading && e.target.tagName === 'IMG') zoom(draft, [...e.target.parentNode.children].indexOf(e.target)); };
+  $('#photoDlg').onclick = e => { if (!e.target.closest('img, button')) e.currentTarget.close(); };
+  $('#photoDlg').onkeydown = e => { const s = e.currentTarget.querySelector('.strip'), dir = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (dir) s.scrollBy({ left: dir * s.clientWidth, behavior: 'smooth' }); };
+  $('#edit').onclick = () => { reading = false; showDraft(); };
   $('#search').onclick = search;
   $('#itemForm').elements.q.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); search(); } };
   $('#pick').onclick = () => { readForm(); $('#itemDlg').close(); setPicking(true); };

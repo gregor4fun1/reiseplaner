@@ -1,0 +1,654 @@
+[
+ {
+  "title": "Bastei – Felsenbrücke über der Elbe",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Aussichtsfelsen in der Sächsischen Schweiz",
+   "Kurzer Spaziergang ab Parkplatz, ca. 1 h",
+   "Kleiner Abstecher ab Dresden",
+   "Stark für Fotos am Morgen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Rathen_und_Elbsandsteingebirge_asv2022-08_img04.jpg/1280px-Rathen_und_Elbsandsteingebirge_asv2022-08_img04.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Basteibr%C3%BCcke_morgens.jpg/1280px-Basteibr%C3%BCcke_morgens.jpg"
+  ],
+  "lat": 50.9616774,
+  "lon": 14.0732367,
+  "place": "Basteibrücke, Lohmen, Sachsen, Deutschland"
+ },
+ {
+  "title": "Świnoujście: Strand und Mühlenbake",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Weißes Seezeichen in Windmühlenform an der Mole",
+   "Breiter Sandstrand zum Beinevertreten",
+   "Gut vor der Nachtfähre"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Beacon_Stawa_M%C5%82yny%2C_%C5%9Awinouj%C5%9Bcie.jpg/1280px-Beacon_Stawa_M%C5%82yny%2C_%C5%9Awinouj%C5%9Bcie.jpg"
+  ],
+  "lat": 53.9262053,
+  "lon": 14.2774077,
+  "place": "Mühlenbake, Swinemünde, Woiwodschaft Westpommern, Polen"
+ },
+ {
+  "title": "Ales Stenar – Steinschiff über der Ostsee",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "59 Steine in Schiffsform auf der Steilküste",
+   "Ca. 20 Min. östlich von Ystad",
+   "Kurzer Fußweg ab Hafen Kåseberga",
+   "Räucherfisch im Hafen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ales_Stenar_from_pole_camera.jpg/1280px-Ales_Stenar_from_pole_camera.jpg"
+  ],
+  "lat": 55.3826539,
+  "lon": 14.0544115,
+  "place": "Ales stenar, Ystads kommun, Schweden"
+ },
+ {
+  "title": "Nationalpark Stenshuvud",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Aussichtshügel direkt an der Küste",
+   "Kurze Wanderung, ca. 1,5 h",
+   "Weißer Sandstrand zum Baden",
+   "Liegt an der Küstenstraße Richtung Norden"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Stenshuvud_mot_s%C3%B6der.jpg/1280px-Stenshuvud_mot_s%C3%B6der.jpg"
+  ],
+  "lat": 55.6596699,
+  "lon": 14.2726993,
+  "place": "Stenshuvuds nationalpark, Simrishamns kommun, Schweden"
+ },
+ {
+  "title": "Burgruine Stegeborg",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Schweden",
+  "features": [
+   "Ruine mit Turm direkt gegenüber der Hütte",
+   "Blick über die Schären",
+   "Zu Fuß oder mit dem Boot"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Stegeborgs_slottsruin.jpg/1280px-Stegeborgs_slottsruin.jpg"
+  ],
+  "lat": 58.4415001,
+  "lon": 16.5979843,
+  "place": "Stegeborgs slottsruin, Söderköpings kommun, Schweden"
+ },
+ {
+  "title": "Schärenangeln mit dem Boot",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Schweden",
+  "features": [
+   "Hecht, Barsch und Zander zwischen den Inseln",
+   "An der Küste ohne Angelkarte erlaubt",
+   "Aluboot der Hütte nutzen",
+   "Schonzeiten und Mindestmaße prüfen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Stanna.jpg/1280px-Stanna.jpg"
+  ],
+  "lat": 58.3432761,
+  "lon": 16.7041062,
+  "place": "Sankt Anna, Söderköpings kommun, Schweden"
+ },
+ {
+  "title": "Kajaktour im Sankt-Anna-Schärengarten",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Schweden",
+  "features": [
+   "Tausende kleine Inseln, ruhiges Wasser",
+   "Kajakverleih in Tyrislöt, vorab buchen",
+   "Halber oder ganzer Tag",
+   "Badepause auf einer Insel"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Asp%C3%B6ja_-_KMB_-_16001000092424.jpg/1280px-Asp%C3%B6ja_-_KMB_-_16001000092424.jpg"
+  ],
+  "lat": 58.3252462,
+  "lon": 16.8956249,
+  "place": "Tyrislöt, Söderköpings kommun, Schweden"
+ },
+ {
+  "title": "Badepause am Vänern bei Karlstad",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Größter See Schwedens",
+   "Badestellen nahe der Stadt",
+   "Letzte Pause vor der norwegischen Grenze"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/V%C3%A4nern_lake_near_Karlstad_-_panoramio.jpg/1280px-V%C3%A4nern_lake_near_Karlstad_-_panoramio.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Karlstad_Skutberget_1.jpg/1280px-Karlstad_Skutberget_1.jpg"
+  ],
+  "lat": 59.3809146,
+  "lon": 13.5027631,
+  "place": "Karlstad, Schweden"
+ },
+ {
+  "title": "Holmenkollen-Schanze",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Blick vom Schanzenturm über Oslo und den Fjord",
+   "Skimuseum im Turm",
+   "Zipline von der Schanze, Öffnungszeiten prüfen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/19-08-25-Oslo_Holmenkollenbakken-RalfR.jpg/1280px-19-08-25-Oslo_Holmenkollenbakken-RalfR.jpg"
+  ],
+  "lat": 59.9644493,
+  "lon": 10.6667912,
+  "place": "Holmenkollbakken, Oslo, Norwegen"
+ },
+ {
+  "title": "Låtefossen – Zwillingswasserfall an der Straße",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Zwei Fälle stürzen unter der Straßenbrücke durch",
+   "Parkplatz direkt daneben",
+   "Kurz vor Odda, 10 Min. Stopp",
+   "Stark für Aufnahmen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tour_Hardangervidda_2011.jpg/1280px-Tour_Hardangervidda_2011.jpg"
+  ],
+  "lat": 59.9478953,
+  "lon": 6.58476,
+  "place": "Låtefossen, Skare, Norwegen"
+ },
+ {
+  "title": "Gletscherwanderung zum Buerbreen",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Übernachtung Odda",
+  "features": [
+   "Wanderung zur Gletscherzunge, ca. 3 h hin und zurück",
+   "Seile und Hängebrücken am Weg",
+   "Start im Buerdalen bei Odda",
+   "Feste Schuhe, bei Regen rutschig"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Buerbreen.JPG/1280px-Buerbreen.JPG"
+  ],
+  "lat": 60.04456,
+  "lon": 6.4773372,
+  "place": "Buarbreen, Odda, Norwegen"
+ },
+ {
+  "title": "Bondhusvatnet – Gletschersee",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Leichte Wanderung zum See, ca. 1 h pro Richtung",
+   "Blick auf den Bondhusbreen",
+   "Von Odda durch den Folgefonntunnel",
+   "Gut als Stopp auf dem Weg nach Sotra"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bondhusvatnet_-_Kvinnherad%2C_Norway_2021-07-27_%2809%29.jpg/1280px-Bondhusvatnet_-_Kvinnherad%2C_Norway_2021-07-27_%2809%29.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Rowboat_on_Bondhusvatnet_with_Bondhusbrea%2C_Hardanger%2C_Norway%2C_2011-tunliweb.jpg/1280px-Rowboat_on_Bondhusvatnet_with_Bondhusbrea%2C_Hardanger%2C_Norway%2C_2011-tunliweb.jpg"
+  ],
+  "lat": 60.0868932,
+  "lon": 6.2866723,
+  "place": "Bondhusvatnet, Kvinnherad, Norwegen"
+ },
+ {
+  "title": "Husedalen: vier Wasserfälle",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Wanderung an vier großen Wasserfällen entlang",
+   "Ganze Runde ca. 5 h, bis zum ersten Fall 1 h",
+   "Start in Kinsarvik am Hardangerfjord"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Husedalen.jpg/1280px-Husedalen.jpg"
+  ],
+  "lat": 60.3757875,
+  "lon": 6.7196524,
+  "place": "Kinsarvik, Norwegen"
+ },
+ {
+  "title": "Vøringsfossen",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "182 m hoher Wasserfall",
+   "Stahlbrücke über die Schlucht",
+   "Abstecher über Eidfjord, ca. 1 h pro Richtung"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%22Der_Blick_auf_den_V%C3%B6ringsfossen_mit_dem_imposanten_Taleinschnitt_ist_ein_tolles_Erlebnis%22_03.jpg/1280px-%22Der_Blick_auf_den_V%C3%B6ringsfossen_mit_dem_imposanten_Taleinschnitt_ist_ein_tolles_Erlebnis%22_03.jpg"
+  ],
+  "lat": 60.4270509,
+  "lon": 7.2508812,
+  "place": "Vøringsfossen, Eidfjord, Norwegen"
+ },
+ {
+  "title": "Steinsdalsfossen – hinter den Wasserfall gehen",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Weg führt hinter dem Wasserfall durch",
+   "Parkplatz direkt daneben, 20 Min. Stopp",
+   "Liegt auf dem Weg von Odda nach Bergen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Steinsdalsfossen.jpg/1280px-Steinsdalsfossen.jpg"
+  ],
+  "lat": 60.3707859,
+  "lon": 6.1028797,
+  "place": "Steinsdalsfossen, Øvsthus, Norwegen"
+ },
+ {
+  "title": "Stoltzekleiven – Treppe über Bergen",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Rund 900 Steinstufen steil nach oben",
+   "Ca. 30–45 Min. Aufstieg",
+   "Blick über Stadt und Fjord",
+   "Oben weiter Richtung Fløyen möglich"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Stoltzekleiven_tretrapper.JPG/1280px-Stoltzekleiven_tretrapper.JPG",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Stoltzekleiven_start.JPG/1280px-Stoltzekleiven_start.JPG"
+  ],
+  "lat": 60.4122889,
+  "lon": 5.3351773,
+  "place": "Stoltzekleiven, Bergen, Norwegen"
+ },
+ {
+  "title": "Nordnes Sjøbad: Meerwasserbad mit Sauna",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Beheiztes Meerwasserbecken direkt am Fjord",
+   "Sauna und Sprung ins Meer",
+   "Öffnungszeiten prüfen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Nordnes_001.jpg/1280px-Nordnes_001.jpg"
+  ],
+  "lat": 60.3989675,
+  "lon": 5.3025007,
+  "place": "Nordnes Sjøbad, Bergen, Norwegen"
+ },
+ {
+  "title": "Fjell Festning – Bunkeranlage auf Sotra",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Deutsche Küstenfestung aus dem Zweiten Weltkrieg",
+   "Tunnel und Geschützstellung auf dem Berg",
+   "Weiter Blick über Sotra",
+   "Öffnungszeiten prüfen"
+  ],
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/7/74/1963FjellFestningKanon.jpg"
+  ],
+  "lat": 60.32555,
+  "lon": 5.083709,
+  "place": "Fjell festning, Fjell, Norwegen"
+ },
+ {
+  "title": "Meeresangeln vor Sotra",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Seelachs, Dorsch, Makrele, Leng",
+   "Im Meer ohne Angelkarte, nur Handangel",
+   "Echolot und Plotter am Boot nutzen",
+   "Achtung: Wetter und Seegang vorher prüfen",
+   "Mindestmaße beachten"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sotra-Bergen-Norwegia.JPG/1280px-Sotra-Bergen-Norwegia.JPG"
+  ],
+  "lat": 60.3,
+  "lon": 5,
+  "place": "Sotra"
+ },
+ {
+  "title": "Rubjerg Knude Fyr – Leuchtturm in der Düne",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Leuchtturm mitten in einer Wanderdüne",
+   "Ca. 30 Min. südlich von Hirtshals",
+   "Fußweg durch den Sand, ca. 20 Min.",
+   "Stark für Aufnahmen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Paraglider_passing_Rubjerg_Knude_Lighthouse_%2853734331205%29.jpg/1280px-Paraglider_passing_Rubjerg_Knude_Lighthouse_%2853734331205%29.jpg"
+  ],
+  "lat": 57.4515474,
+  "lon": 9.795314,
+  "place": "Rubjerg Knude Fyr, Lønstrup, Dänemark"
+ },
+ {
+  "title": "Grenen bei Skagen – wo zwei Meere sich treffen",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Nordspitze Dänemarks, Nordsee trifft Ostsee",
+   "Ca. 45 Min. Abstecher ab Hirtshals",
+   "Spaziergang über den Strand zur Spitze"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Skagen_aka_the_skaw_northmost_point_of_denmark_6th_may_2006.jpg/1280px-Skagen_aka_the_skaw_northmost_point_of_denmark_6th_may_2006.jpg"
+  ],
+  "lat": 57.7462385,
+  "lon": 10.6501721,
+  "place": "Grenen, Skagen, Region Nordjütland, Dänemark"
+ },
+ {
+  "title": "Råbjerg Mile – Wanderdüne",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Größte Wanderdüne Nordeuropas",
+   "Frei begehbar, wirkt wie Wüste",
+   "Liegt auf dem Weg nach Skagen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/R%C3%A5bjerg_Mile_Denmark_%282026-08-21%29_19.jpg/1280px-R%C3%A5bjerg_Mile_Denmark_%282026-08-21%29_19.jpg"
+  ],
+  "lat": 57.647806,
+  "lon": 10.4096111,
+  "place": "Råbjerg Mile, Kandestederne, Region Nordjütland, Dänemark"
+ },
+ {
+  "title": "Oslo: Fjordsauna und Operndach",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Schwimmende Saunen direkt am Hafen, z. B. KOK Oslo",
+   "Sauna und Sprung in den Oslofjord",
+   "Vorab online buchen",
+   "Danach aufs Dach der Oper, kostenlos"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Let%27s_go_to_the_Opera.jpg/1280px-Let%27s_go_to_the_Opera.jpg"
+  ],
+  "lat": 59.9075238,
+  "lon": 10.7526806,
+  "place": "Opernhaus Oslo, Oslo, Norwegen"
+ },
+ {
+  "title": "Klettern am Ågelsjön",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Schweden",
+  "features": [
+   "Bekanntestes Klettergebiet in Östergötland",
+   "Granitwände direkt am See, weit über 100 Routen",
+   "Baden und Grillen am Ufer",
+   "Parkplatz am Ostufer, Anfahrt über Straße 55",
+   "Achtung: Naturreservat, Sperrungen wegen Vogelbrut prüfen",
+   "Topo vorab bei 27crags ansehen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%C3%85gelsj%C3%B6n_vy2.JPG/1280px-%C3%85gelsj%C3%B6n_vy2.JPG",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/%C3%85gelsj%C3%B6n_vy1.jpg/1280px-%C3%85gelsj%C3%B6n_vy1.jpg"
+  ],
+  "lat": 58.6827723,
+  "lon": 16.0938234,
+  "place": "Ågelsjön, Skriketorp, Schweden"
+ },
+ {
+  "title": "Nationalpark Tiveden – Urwald und Felsen",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Wilder Wald mit riesigen Felsblöcken",
+   "Rundwege von 2 bis 9 km",
+   "Baden am See Trehörningen",
+   "Abstecher auf dem Weg nach Oslo",
+   "Stark für Aufnahmen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/T%C3%A4rnkullerundan_20170618_05.jpg/1280px-T%C3%A4rnkullerundan_20170618_05.jpg"
+  ],
+  "lat": 58.7156534,
+  "lon": 14.6149559,
+  "place": "Tivedens nationalpark, Laxå kommun, Schweden"
+ },
+ {
+  "title": "Kolsåstoppen – Wandern und Klettern bei Oslo",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Klassisches Klettergebiet vor Oslo",
+   "Wanderung zum Gipfel ca. 1,5 h",
+   "Blick über den Oslofjord"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kols%C3%A5stoppen_naturreservat.jpg/1280px-Kols%C3%A5stoppen_naturreservat.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kols%C3%A5stoppen.jpg/1280px-Kols%C3%A5stoppen.jpg"
+  ],
+  "lat": 59.9211056,
+  "lon": 10.5173309,
+  "place": "Kolsåstoppen søndre, Kolsås, Norwegen"
+ },
+ {
+  "title": "Gaustatoppen – Gipfel über Telemark",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "1.883 m, einer der weitesten Ausblicke Norwegens",
+   "Aufstieg ab Stavsro ca. 2–3 h",
+   "Abstecher von der E134 über Rjukan",
+   "Nur bei gutem Wetter lohnend",
+   "Stark für Aufnahmen"
+  ],
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/9/9f/Rjukan_Gaustatoppen.jpg"
+  ],
+  "lat": 59.8542086,
+  "lon": 8.6492648,
+  "place": "Gaustatoppen, Rjukan, Norwegen"
+ },
+ {
+  "title": "Via Ferrata Kyrkjeveggen am Åkrafjord",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Übernachtung Odda",
+  "features": [
+   "Einer der anspruchsvollsten Klettersteige Norwegens",
+   "Ca. 900 m lang, geführt 5–7 h",
+   "Nur mit Guide, früh buchen",
+   "Langfoss-Wasserfall direkt daneben",
+   "Fjordsauna Heit Åkrafjorden in der Nähe"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Fj%C3%A6ra_sett_fra_Hidleren.jpg/1280px-Fj%C3%A6ra_sett_fra_Hidleren.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%C3%85krafjorden_Langfossen_%28cropped%29.jpg/1280px-%C3%85krafjorden_Langfossen_%28cropped%29.jpg"
+  ],
+  "lat": 59.87,
+  "lon": 6.38,
+  "place": "Fjæra"
+ },
+ {
+  "title": "Blaueis-Wanderung auf dem Folgefonna",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Geführte Gletschertour mit Steigeisen und Seil",
+   "5–6 h, Start am Fonna-Skizentrum, 19 km ab Jondal",
+   "Täglich von Juni bis Oktober",
+   "Ab ca. 790–1.190 NOK pro Person",
+   "Anbieter: Folgefonni Breførarlag, vorab buchen"
+  ],
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/5/5c/Folgefond_Glacier_Hardanger_Fjord_Norway.jpg"
+  ],
+  "lat": 60.2756458,
+  "lon": 6.2522294,
+  "place": "Jondal, Norwegen"
+ },
+ {
+  "title": "Dronningstien – Panoramaweg über dem Sørfjord",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Höhenweg von Kinsarvik nach Lofthus",
+   "Ganzer Tag, ca. 16 km, steiler Auf- und Abstieg",
+   "Blick auf Fjord und Folgefonna",
+   "Stark für Aufnahmen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hardanger-S%C3%B8rfjorden-Lofthus-norwegian-fjords-tunliweb.jpg/1280px-Hardanger-S%C3%B8rfjorden-Lofthus-norwegian-fjords-tunliweb.jpg"
+  ],
+  "lat": 60.33,
+  "lon": 6.66,
+  "place": "Lofthus"
+ },
+ {
+  "title": "Heit Grimo Sauna am Sørfjord",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Fjordsauna am Kai, an der Straße Odda – Utne",
+   "Wird zur gebuchten Zeit vorgeheizt",
+   "Sprung in den Fjord",
+   "Vorab buchen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/S%C3%B8rfjorden%2C_2011_August.jpg/1280px-S%C3%B8rfjorden%2C_2011_August.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Fruit_blossom_orchard_above_S%C3%B8rfjorden%2C_Hardanger%2C_Norway%2C_2022-tunliweb.jpg/1280px-Fruit_blossom_orchard_above_S%C3%B8rfjorden%2C_Hardanger%2C_Norway%2C_2022-tunliweb.jpg"
+  ],
+  "lat": 60.3859962,
+  "lon": 6.6447195,
+  "place": "Grimo, Ullensvang, Norwegen"
+ },
+ {
+  "title": "Heit Bergen Sauna – schwimmende Sauna",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Schwimmende Saunen im Hafen, Standort Laksevåg liegt Richtung Sotra",
+   "Sauna und Sprung in den Fjord",
+   "Ab ca. 169 NOK pro Person",
+   "Mindestens 12 h vorher online buchen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%22Bergen%2C_das_Herz_der_Fjorde%22_05.jpg/1280px-%22Bergen%2C_das_Herz_der_Fjorde%22_05.jpg"
+  ],
+  "lat": 60.3648046,
+  "lon": 5.2218609,
+  "place": "Laksevåg, Bergen, Norwegen"
+ },
+ {
+  "title": "Klettern auf Sotra",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Laut Visit Norway einige der besten Kletterfelsen Norwegens",
+   "Küstenfels mit Blick aufs Meer",
+   "Genaue Sektoren und Topo vorab heraussuchen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/BildoeySotra.jpg/1280px-BildoeySotra.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sotra-Bergen-Norwegia.JPG/1280px-Sotra-Bergen-Norwegia.JPG"
+  ],
+  "lat": 60.315733,
+  "lon": 5.1011699,
+  "place": "Sotra, Norwegen"
+ },
+ {
+  "title": "Abseilen an den Küstenklippen in Øygarden",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Geführte Tour mit Abseilen in eine Schlucht am Hjeltefjord",
+   "Auch Coasteering wird in der Region angeboten",
+   "Anbieter und Termine prüfen, vorab buchen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Skogs%C3%B8yna.JPG/1280px-Skogs%C3%B8yna.JPG",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Helles%C3%B8y25g.jpg/1280px-Helles%C3%B8y25g.jpg"
+  ],
+  "lat": 60.4267846,
+  "lon": 4.7265289,
+  "place": "Øygarden, Norwegen"
+ },
+ {
+  "title": "Lyderhorn – Hausberg Richtung Sotra",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": "Hütte Norwegen",
+  "features": [
+   "Einer der sieben Berge Bergens, 396 m",
+   "Aufstieg ca. 1 h",
+   "Blick über Schären, Sotra und Stadt",
+   "Gut für Aufnahmen bei Sonnenuntergang"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lyderhorn.jpg/1280px-Lyderhorn.jpg"
+  ],
+  "lat": 60.3737874,
+  "lon": 5.2420929,
+  "place": "Lyderhorn, Bergen, Norwegen"
+ },
+ {
+  "title": "Rafting in Voss",
+  "kind": "aktivitaet",
+  "author": "Claude",
+  "parent": null,
+  "features": [
+   "Wildwasser-Rafting auf der Raundalselva",
+   "Ca. 3 h, ab ca. 150 € pro Person",
+   "Voss ist das Zentrum für Extremsport in Norwegen",
+   "Vorab buchen"
+  ],
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Voss_-_Vangskyrkja_sett_fra_vest.jpg/1280px-Voss_-_Vangskyrkja_sett_fra_vest.jpg"
+  ],
+  "lat": 60.6837067,
+  "lon": 6.4079051,
+  "place": "Voss, Norwegen"
+ }
+]
